@@ -6,7 +6,7 @@ QUEUED ON META means Facebook is holding the post and will put it out at that ti
 
 DONE means the publisher asked Meta after the slot and Meta confirmed the post is live - not that it was supposed to go out. DID NOT PUBLISH - CHECK means the slot passed and Meta says it is still unpublished; nothing is retried automatically, so that one needs a decision.
 
-Last updated: 2026-11-30 09:41 UTC
+Last updated: 2026-11-30 09:56 UTC
 
 | Day | Time | Post | State | Where |
 |---|---|---|---|---|
@@ -126,7 +126,7 @@ Last updated: 2026-11-30 09:41 UTC
 | Thu 26 Nov | 10:00 | Job photo — An underfloor heating manifold | DONE | Facebook + Instagram |
 | Fri 27 Nov | 11:30 | Job photo — A boiler service in a kitchen cupboard | DONE | Facebook + Instagram |
 | Sat 28 Nov | 10:00 | Job photo — Mains pressure hot water from a small tank | DONE | Facebook + Instagram |
-| Mon 30 Nov | 09:45 | Job photo — Is there room to service your boiler? | QUEUED ON META | Facebook + Instagram |
+| Mon 30 Nov | 09:45 | Job photo — Is there room to service your boiler? | DONE | Facebook + Instagram |
 | Tue 1 Dec | 10:00 | Job photo — Garage boilers and frost | QUEUED ON META | Facebook + Instagram |
 | Wed 2 Dec | 09:30 | Job photo — What comes with a new boiler | QUEUED ON META | Facebook + Instagram |
 | Thu 3 Dec | 10:00 | Job photo — The red tank inside your boiler | QUEUED ON META | Facebook + Instagram |
