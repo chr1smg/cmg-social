@@ -2627,11 +2627,18 @@
       "style": "jobphoto",
       "blocked": "",
       "facebook": {
-        "status": "scheduled",
+        "status": "published",
         "scheduledPostId": "110510101534769_1149115531201222",
         "scheduledFor": "2026-12-02 09:30",
         "page": "cmg",
-        "verified": "seen in scheduled_posts"
+        "verified": "is_published read back off Meta after the slot",
+        "permalink": "https://www.facebook.com/photo.php?fbid=1149115531201222&set=a.448112374634878&type=3",
+        "publishedAt": "2 Dec 2026, 09:38"
+      },
+      "instagram": {
+        "status": "published",
+        "permalink": "https://www.instagram.com/p/DgcQGgWkf84/",
+        "publishedAt": "2 Dec 2026, 09:38"
       }
     },
     {
