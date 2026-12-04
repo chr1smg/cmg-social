@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-04 12:21 UTC",
+  "checkedAt": "2026-12-04 12:36 UTC",
   "tokenError": null,
-  "expected": 5,
+  "expected": 6,
   "ok": [
     {
       "id": 148,
@@ -37,6 +37,13 @@
       "title": "Job photo \u2014 The red tank inside your boiler",
       "recordedIg": "published",
       "permalink": "https://www.instagram.com/p/Dge5DFHG6P8/"
+    },
+    {
+      "id": 153,
+      "slot": "2026-12-04 11:30",
+      "title": "Job photo \u2014 A magnetic filter on an existing boiler",
+      "recordedIg": "published",
+      "permalink": "https://www.instagram.com/p/DghnJJvlAam/"
     }
   ],
   "missing": [],
