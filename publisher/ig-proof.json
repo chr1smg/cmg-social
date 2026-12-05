@@ -1,15 +1,8 @@
 {
-  "checkedAt": "2026-12-04 20:57 UTC",
+  "checkedAt": "2026-12-05 12:27 UTC",
   "tokenError": null,
   "expected": 6,
   "ok": [
-    {
-      "id": 148,
-      "slot": "2026-11-28 10:00",
-      "title": "Job photo \u2014 Mains pressure hot water from a small tank",
-      "recordedIg": "published",
-      "permalink": "https://www.instagram.com/p/DgR_jHsFnNZ/"
-    },
     {
       "id": 149,
       "slot": "2026-11-30 09:45",
@@ -44,6 +37,13 @@
       "title": "Job photo \u2014 A magnetic filter on an existing boiler",
       "recordedIg": "published",
       "permalink": "https://www.instagram.com/p/DghnJJvlAam/"
+    },
+    {
+      "id": 154,
+      "slot": "2026-12-05 10:00",
+      "title": "Job photo \u2014 A heat pump cylinder under the stairs",
+      "recordedIg": "published",
+      "permalink": "https://www.instagram.com/p/DgkCRwbFe_O/"
     }
   ],
   "missing": [],
