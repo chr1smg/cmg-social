@@ -1,15 +1,8 @@
 {
-  "checkedAt": "2026-12-08 23:36 UTC",
+  "checkedAt": "2026-12-09 12:19 UTC",
   "tokenError": null,
-  "expected": 4,
+  "expected": 3,
   "ok": [
-    {
-      "id": 151,
-      "slot": "2026-12-02 09:30",
-      "title": "Job photo \u2014 What comes with a new boiler",
-      "recordedIg": "published",
-      "permalink": "https://www.instagram.com/p/DgcQGgWkf84/"
-    },
     {
       "id": 152,
       "slot": "2026-12-03 10:00",
