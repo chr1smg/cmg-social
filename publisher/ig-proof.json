@@ -1,15 +1,8 @@
 {
-  "checkedAt": "2026-12-11 05:56 UTC",
+  "checkedAt": "2026-12-11 12:16 UTC",
   "tokenError": null,
-  "expected": 2,
+  "expected": 1,
   "ok": [
-    {
-      "id": 153,
-      "slot": "2026-12-04 11:30",
-      "title": "Job photo \u2014 A magnetic filter on an existing boiler",
-      "recordedIg": "published",
-      "permalink": "https://www.instagram.com/p/DghnJJvlAam/"
-    },
     {
       "id": 154,
       "slot": "2026-12-05 10:00",
