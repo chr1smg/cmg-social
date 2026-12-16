@@ -2727,11 +2727,18 @@
       "style": "icon",
       "blocked": "",
       "facebook": {
-        "status": "scheduled",
+        "status": "published",
         "scheduledPostId": "110510101534769_1175889768523798",
         "scheduledFor": "2026-12-16 09:45",
         "page": "cmg",
-        "verified": "seen in scheduled_posts"
+        "verified": "is_published read back off Meta after the slot",
+        "permalink": "https://www.facebook.com/photo.php?fbid=1175889768523798&set=a.448112374634878&type=3",
+        "publishedAt": "16 Dec 2026, 09:57"
+      },
+      "instagram": {
+        "status": "published",
+        "permalink": "https://www.instagram.com/p/DhAVWEyldz2/",
+        "publishedAt": "16 Dec 2026, 09:57"
       }
     },
     {

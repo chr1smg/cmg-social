@@ -14138,3 +14138,5 @@
 {"at":"2026-12-15T21:24:36.432Z","cmd":"schedule-week","post":158,"page":"cmg","result":"scheduled","fbPostId":"110510101534769_1175889905190451","slot":"2026-12-21 10:00","verified":"seen in scheduled_posts"}
 {"at":"2026-12-15T21:24:38.386Z","cmd":"schedule-week","post":159,"page":"cmg","result":"scheduled","fbPostId":"110510101534769_1175889948523780","slot":"2026-12-19 10:00","verified":"seen in scheduled_posts"}
 {"at":"2026-12-15T21:24:40.258Z","cmd":"schedule-week","post":160,"page":"cmg","result":"scheduled","fbPostId":"110510101534769_1175890005190441","slot":"2026-12-22 10:00","verified":"seen in scheduled_posts"}
+{"at":"2026-12-16T09:57:25.787Z","cmd":"publish-due","post":155,"platform":"instagram","result":"published","permalink":"https://www.instagram.com/p/DhAVWEyldz2/"}
+{"at":"2026-12-16T09:57:26.499Z","cmd":"confirm-published","post":155,"result":"published","permalink":"https://www.facebook.com/photo.php?fbid=1175889768523798&set=a.448112374634878&type=3"}
