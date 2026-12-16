@@ -1,8 +1,16 @@
 {
-  "checkedAt": "2026-12-16 05:59 UTC",
+  "checkedAt": "2026-12-16 12:28 UTC",
   "tokenError": null,
-  "expected": 0,
-  "ok": [],
+  "expected": 1,
+  "ok": [
+    {
+      "id": 155,
+      "slot": "2026-12-16 09:45",
+      "title": "CMG \u2014 icon: 3 signs to act on before the cold",
+      "recordedIg": "published",
+      "permalink": "https://www.instagram.com/p/DhAVWEyldz2/"
+    }
+  ],
   "missing": [],
   "test": false
 }
