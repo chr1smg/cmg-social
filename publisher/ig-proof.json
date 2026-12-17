@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-16 21:10 UTC",
+  "checkedAt": "2026-12-17 12:18 UTC",
   "tokenError": null,
-  "expected": 1,
+  "expected": 2,
   "ok": [
     {
       "id": 155,
@@ -9,6 +9,13 @@
       "title": "CMG \u2014 icon: 3 signs to act on before the cold",
       "recordedIg": "published",
       "permalink": "https://www.instagram.com/p/DhAVWEyldz2/"
+    },
+    {
+      "id": 156,
+      "slot": "2026-12-17 10:00",
+      "title": "CMG \u2014 myth: if it works it does not need a service",
+      "recordedIg": "published",
+      "permalink": "https://www.instagram.com/p/DhC6xpSoW9t/"
     }
   ],
   "missing": [],
