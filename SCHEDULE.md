@@ -6,7 +6,7 @@ QUEUED ON META means Facebook is holding the post and will put it out at that ti
 
 DONE means the publisher asked Meta after the slot and Meta confirmed the post is live - not that it was supposed to go out. DID NOT PUBLISH - CHECK means the slot passed and Meta says it is still unpublished; nothing is retried automatically, so that one needs a decision.
 
-Last updated: 2026-12-18 09:22 UTC
+Last updated: 2026-12-18 09:37 UTC
 
 | Day | Time | Post | State | Where |
 |---|---|---|---|---|
@@ -134,7 +134,7 @@ Last updated: 2026-12-18 09:22 UTC
 | Sat 5 Dec | 10:00 | Job photo — A heat pump cylinder under the stairs | DONE | Facebook + Instagram |
 | Wed 16 Dec | 09:45 | CMG — icon: 3 signs to act on before the cold | DONE | Facebook + Instagram |
 | Thu 17 Dec | 10:00 | CMG — myth: if it works it does not need a service | DONE | Facebook + Instagram |
-| Fri 18 Dec | 09:30 | CMG — steps: bleeding a radiator | QUEUED ON META | Facebook + Instagram |
+| Fri 18 Dec | 09:30 | CMG — steps: bleeding a radiator | DONE | Facebook + Instagram |
 | Sat 19 Dec | 10:00 | CMG — steps: going away for Christmas | QUEUED ON META | Facebook + Instagram |
 | Mon 21 Dec | 10:00 | CMG — icon: unvented cylinders | QUEUED ON META | Facebook + Instagram |
 | Tue 22 Dec | 10:00 | CMG — icon: where is your stopcock | QUEUED ON META | Facebook + Instagram |
