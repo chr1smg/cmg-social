@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-17 23:39 UTC",
+  "checkedAt": "2026-12-18 12:23 UTC",
   "tokenError": null,
-  "expected": 2,
+  "expected": 3,
   "ok": [
     {
       "id": 155,
@@ -16,6 +16,13 @@
       "title": "CMG \u2014 myth: if it works it does not need a service",
       "recordedIg": "published",
       "permalink": "https://www.instagram.com/p/DhC6xpSoW9t/"
+    },
+    {
+      "id": 157,
+      "slot": "2026-12-18 09:30",
+      "title": "CMG \u2014 steps: bleeding a radiator",
+      "recordedIg": "published",
+      "permalink": "https://www.instagram.com/p/DhFcph3HAat/"
     }
   ],
   "missing": [],
