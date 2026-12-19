@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-18 23:44 UTC",
+  "checkedAt": "2026-12-19 12:29 UTC",
   "tokenError": null,
-  "expected": 3,
+  "expected": 4,
   "ok": [
     {
       "id": 155,
@@ -23,6 +23,13 @@
       "title": "CMG \u2014 steps: bleeding a radiator",
       "recordedIg": "published",
       "permalink": "https://www.instagram.com/p/DhFcph3HAat/"
+    },
+    {
+      "id": 159,
+      "slot": "2026-12-19 10:00",
+      "title": "CMG \u2014 steps: going away for Christmas",
+      "recordedIg": "published",
+      "permalink": "https://www.instagram.com/p/DhIFk9qmwss/"
     }
   ],
   "missing": [],
