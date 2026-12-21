@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-20 23:39 UTC",
+  "checkedAt": "2026-12-21 12:26 UTC",
   "tokenError": null,
-  "expected": 4,
+  "expected": 5,
   "ok": [
     {
       "id": 155,
@@ -23,6 +23,13 @@
       "title": "CMG \u2014 steps: bleeding a radiator",
       "recordedIg": "published",
       "permalink": "https://www.instagram.com/p/DhFcph3HAat/"
+    },
+    {
+      "id": 158,
+      "slot": "2026-12-21 10:00",
+      "title": "CMG \u2014 icon: unvented cylinders",
+      "recordedIg": "published",
+      "permalink": "https://www.instagram.com/p/DhNOup-EYPj/"
     },
     {
       "id": 159,
