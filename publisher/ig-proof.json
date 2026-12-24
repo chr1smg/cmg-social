@@ -1,15 +1,8 @@
 {
-  "checkedAt": "2026-12-24 00:27 UTC",
+  "checkedAt": "2026-12-24 12:28 UTC",
   "tokenError": null,
-  "expected": 5,
+  "expected": 4,
   "ok": [
-    {
-      "id": 156,
-      "slot": "2026-12-17 10:00",
-      "title": "CMG \u2014 myth: if it works it does not need a service",
-      "recordedIg": "published",
-      "permalink": "https://www.instagram.com/p/DhC6xpSoW9t/"
-    },
     {
       "id": 157,
       "slot": "2026-12-18 09:30",
