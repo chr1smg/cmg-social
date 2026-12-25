@@ -1,15 +1,8 @@
 {
-  "checkedAt": "2026-12-25 00:19 UTC",
+  "checkedAt": "2026-12-25 12:18 UTC",
   "tokenError": null,
-  "expected": 4,
+  "expected": 3,
   "ok": [
-    {
-      "id": 157,
-      "slot": "2026-12-18 09:30",
-      "title": "CMG \u2014 steps: bleeding a radiator",
-      "recordedIg": "published",
-      "permalink": "https://www.instagram.com/p/DhFcph3HAat/"
-    },
     {
       "id": 158,
       "slot": "2026-12-21 10:00",
