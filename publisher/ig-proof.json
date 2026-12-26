@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-26 00:10 UTC",
+  "checkedAt": "2026-12-26 12:24 UTC",
   "tokenError": null,
-  "expected": 3,
+  "expected": 2,
   "ok": [
     {
       "id": 158,
@@ -9,13 +9,6 @@
       "title": "CMG \u2014 icon: unvented cylinders",
       "recordedIg": "published",
       "permalink": "https://www.instagram.com/p/DhNOup-EYPj/"
-    },
-    {
-      "id": 159,
-      "slot": "2026-12-19 10:00",
-      "title": "CMG \u2014 steps: going away for Christmas",
-      "recordedIg": "published",
-      "permalink": "https://www.instagram.com/p/DhIFk9qmwss/"
     },
     {
       "id": 160,
