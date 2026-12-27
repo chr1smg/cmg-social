@@ -933,6 +933,72 @@
    "caption": "Do you know where your stopcock is? If a pipe bursts it is the one thing that stops the water, and most people only go looking for it once the ceiling is wet.\nIt is usually under the kitchen sink, by the front door or under the stairs, where the water main comes in. Find it now and turn it off and back on once. If it will not move, do not force it, as an old stopcock can snap. A seized stopcock is worth sorting before the frost, not during it.\nBook a visit at www.cmghp.co.uk/book\n\nGas Safe Reg 917962 · CIPHE Reg 129130 · 01204 961827",
    "style": "icon",
    "blocked": ""
+  },
+  {
+   "id": 161,
+   "slot": "2026-12-28 09:45",
+   "page": "cmg",
+   "title": "CMG — icon: radiator cold at the bottom",
+   "image": "d25_icon_radiator_cold_bottom.jpg",
+   "imageUrl": "https://raw.githubusercontent.com/chr1smg/cmg-social/main/graphics/d25_icon_radiator_cold_bottom.jpg",
+   "caption": "Radiator warm at the top and cold at the bottom? That usually means sludge has settled inside it. Sludge is the black, rusty muck that builds up in an older heating system over the years.\n1. Bleeding will not fix it. Bleeding lets out air, and air leaves a radiator cold at the top, not the bottom.\n2. If one or two radiators are cold at the bottom, the rest of the system often has sludge in it too, and it makes your boiler and pump work harder.\n3. Black water when you bleed a radiator is another sign.\nTaking radiators off the wall to clean them out is a job for an engineer. If you smell gas, ring the National Gas Emergency line on 0800 111 999.\nIf your radiators are cold at the bottom, book a visit at www.cmghp.co.uk/book\nI'm closed for Christmas and back at work on Thursday 7 January 2027, so visits start again from then.\n\nGas Safe Reg 917962 · CIPHE Reg 129130 · 01204 961827",
+   "style": "icon",
+   "blocked": ""
+  },
+  {
+   "id": 162,
+   "slot": "2026-12-29 10:00",
+   "page": "cmg",
+   "title": "CMG — myth: turning the thermostat up heats faster",
+   "image": "d26_myth_thermostat_up_faster.jpg",
+   "imageUrl": "https://raw.githubusercontent.com/chr1smg/cmg-social/main/graphics/d26_myth_thermostat_up_faster.jpg",
+   "caption": "Myth: turning the thermostat right up warms the house faster.\nFact: your boiler heats the house at much the same speed whatever the thermostat says. A higher setting only means it keeps going for longer once the house is warm, and that costs you more. Set it to the temperature you actually want and leave it there.\nIf the house never gets up to that temperature, even with the heating on for hours, something is wrong. Book a visit at www.cmghp.co.uk/book\nI'm closed for Christmas and back at work on Thursday 7 January 2027, so visits start again from then.\n\nGas Safe Reg 917962 · CIPHE Reg 129130 · 01204 961827",
+   "style": "myth",
+   "blocked": ""
+  },
+  {
+   "id": 163,
+   "slot": "2026-12-30 09:30",
+   "page": "cmg",
+   "title": "CMG — explainer: boiler pressure gauge",
+   "image": "d21_explainer_pressure_gauge.jpg",
+   "imageUrl": "https://raw.githubusercontent.com/chr1smg/cmg-social/main/graphics/d21_explainer_pressure_gauge.jpg",
+   "caption": "Have a look at the pressure gauge on your boiler. With the heating off, most sit somewhere around 1 to 1.5 bar, but your boiler's manual gives the right figure for yours.\n1. Below the mark, many boilers stop and show a fault code. The manual shows how to top it up from the filling loop.\n2. Topping it up once in a while is normal. Topping it up every week is not. Water is getting out somewhere.\n3. Climbing well above 2.5 bar when the heating is on points to a fault, often the expansion vessel or a filling loop letting by.\nNever take the boiler casing off to look. If you smell gas, ring the National Gas Emergency line on 0800 111 999.\nIf the pressure will not stay put, book a repair at www.cmghp.co.uk/book/repair\nI'm closed for Christmas and back at work on Thursday 7 January 2027. If it can't wait until then, please ring another Gas Safe engineer.\n\nGas Safe Reg 917962 · CIPHE Reg 129130 · 01204 961827",
+   "style": "explainer",
+   "blocked": ""
+  },
+  {
+   "id": 164,
+   "slot": "2026-12-31 10:00",
+   "page": "cmg",
+   "title": "CMG — steps: frozen condensate pipe",
+   "image": "d22_steps_frozen_condensate.jpg",
+   "imageUrl": "https://raw.githubusercontent.com/chr1smg/cmg-social/main/graphics/d22_steps_frozen_condensate.jpg",
+   "caption": "Boiler stopped on a freezing morning, showing a fault code and maybe gurgling? A likely cause is a frozen condensate pipe. That is the plastic pipe that carries water from the boiler to a drain, and the part that runs outside can freeze solid.\n1. Find where the plastic pipe leaves the house and follow it to the drain.\n2. Pour warm water, not boiling, slowly along the outside section, or hold a hot water bottle on it.\n3. Once it has thawed, reset the boiler the way its manual says.\nNever open or take off the boiler casing. If it will not reset, or you cannot reach the pipe safely, stop there and book a Gas Safe engineer. If you smell gas, ring the National Gas Emergency line on 0800 111 999.\nBook a repair at www.cmghp.co.uk/book/repair\nI'm closed for Christmas and back at work on Thursday 7 January 2027. If it can't wait until then, please ring another Gas Safe engineer.\n\nGas Safe Reg 917962 · CIPHE Reg 129130 · 01204 961827",
+   "style": "steps",
+   "blocked": ""
+  },
+  {
+   "id": 165,
+   "slot": "2027-01-01 10:00",
+   "page": "cmg",
+   "title": "CMG — greeting: Happy New Year",
+   "image": "d27_happy_new_year_2027.jpg",
+   "imageUrl": "https://raw.githubusercontent.com/chr1smg/cmg-social/main/graphics/d27_happy_new_year_2027.jpg",
+   "caption": "Happy New Year from me, Chris, at CMG Heating & Plumbing. Thank you to everyone who had me in their home this past year. I hope 2027 is a good one for you.\nIf your boiler service is due, or something is not working right, you can book a visit at www.cmghp.co.uk/book\nI'm back at work on Thursday 7 January.\n\nGas Safe Reg 917962 · CIPHE Reg 129130 · 01204 961827",
+   "style": "greeting",
+   "blocked": ""
+  },
+  {
+   "id": 166,
+   "slot": "2027-01-02 10:00",
+   "page": "cmg",
+   "title": "CMG — myth: heating off when you go out",
+   "image": "d24_myth_heating_off_when_out.jpg",
+   "imageUrl": "https://raw.githubusercontent.com/chr1smg/cmg-social/main/graphics/d24_myth_heating_off_when_out.jpg",
+   "caption": "Myth: in freezing weather it is best to switch the heating off whenever you go out.\nFact: a house with no heat at all can get cold enough for pipes in lofts, garages and on outside walls to freeze, and a burst pipe does far more damage than the heating costs. Leave it on a low or frost setting while you are out, and lag any pipes in cold spots.\nIf a pipe has frozen, never use a naked flame or a heat gun on it, and if it splits, turn the water off at the stopcock.\nBook a visit at www.cmghp.co.uk/book\nI'm closed for Christmas and back at work on Thursday 7 January 2027. If it can't wait until then, please ring another plumber.\n\nGas Safe Reg 917962 · CIPHE Reg 129130 · 01204 961827",
+   "style": "myth",
+   "blocked": ""
   }
  ]
 }
