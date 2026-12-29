@@ -1,21 +1,21 @@
 {
-  "checkedAt": "2026-12-28 22:36 UTC",
+  "checkedAt": "2026-12-29 12:26 UTC",
   "tokenError": null,
   "expected": 2,
   "ok": [
-    {
-      "id": 160,
-      "slot": "2026-12-22 10:00",
-      "title": "CMG \u2014 icon: where is your stopcock",
-      "recordedIg": "published",
-      "permalink": "https://www.instagram.com/p/DhPyf8LG0GO/"
-    },
     {
       "id": 161,
       "slot": "2026-12-28 09:45",
       "title": "CMG \u2014 icon: radiator cold at the bottom",
       "recordedIg": "published",
       "permalink": "https://www.instagram.com/p/DhfOEQ4kYXJ/"
+    },
+    {
+      "id": 162,
+      "slot": "2026-12-29 10:00",
+      "title": "CMG \u2014 myth: turning the thermostat up heats faster",
+      "recordedIg": "published",
+      "permalink": "https://www.instagram.com/p/Dhh1PHbFqcK/"
     }
   ],
   "missing": [],
