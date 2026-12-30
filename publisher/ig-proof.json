@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-30 01:22 UTC",
+  "checkedAt": "2026-12-30 12:17 UTC",
   "tokenError": null,
-  "expected": 2,
+  "expected": 3,
   "ok": [
     {
       "id": 161,
@@ -16,6 +16,13 @@
       "title": "CMG \u2014 myth: turning the thermostat up heats faster",
       "recordedIg": "published",
       "permalink": "https://www.instagram.com/p/Dhh1PHbFqcK/"
+    },
+    {
+      "id": 163,
+      "slot": "2026-12-30 09:30",
+      "title": "CMG \u2014 explainer: boiler pressure gauge",
+      "recordedIg": "published",
+      "permalink": "https://www.instagram.com/p/DhkVh7snEJc/"
     }
   ],
   "missing": [],
