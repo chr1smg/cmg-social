@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-31 01:06 UTC",
+  "checkedAt": "2026-12-31 12:23 UTC",
   "tokenError": null,
-  "expected": 3,
+  "expected": 4,
   "ok": [
     {
       "id": 161,
@@ -23,6 +23,13 @@
       "title": "CMG \u2014 explainer: boiler pressure gauge",
       "recordedIg": "published",
       "permalink": "https://www.instagram.com/p/DhkVh7snEJc/"
+    },
+    {
+      "id": 164,
+      "slot": "2026-12-31 10:00",
+      "title": "CMG \u2014 steps: frozen condensate pipe",
+      "recordedIg": "published",
+      "permalink": "https://www.instagram.com/p/Dhm-c2UFTx4/"
     }
   ],
   "missing": [],
