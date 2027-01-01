@@ -2977,11 +2977,18 @@
       "style": "greeting",
       "blocked": "",
       "facebook": {
-        "status": "scheduled",
+        "status": "published",
         "scheduledPostId": "110510101534769_1188637513915690",
         "scheduledFor": "2027-01-01 10:00",
         "page": "cmg",
-        "verified": "seen in scheduled_posts"
+        "verified": "is_published read back off Meta after the slot",
+        "permalink": "https://www.facebook.com/photo.php?fbid=1188637513915690&set=a.448112374634878&type=3",
+        "publishedAt": "1 Jan 2027, 10:07"
+      },
+      "instagram": {
+        "status": "published",
+        "permalink": "https://www.instagram.com/p/DhpjNMUFbQk/",
+        "publishedAt": "1 Jan 2027, 10:07"
       }
     },
     {
